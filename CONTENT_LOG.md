@@ -4,7 +4,7 @@ Level: A1–A2. Check this list before planning new posts so topics and words ar
 ## Verbs already taught (conjugation shown)
 essere, avere, parlare, abitare, chiamarsi, dormire, scrivere, uscire, sapere, conoscere,
 leggere, aprire, chiudere, ascoltare, comprare, andare, piacere, guardare, arrivare (passato prossimo),
-sembrare, bastare, prendere, partire, pagare, cercare, prenotare
+sembrare, bastare, prendere, partire, pagare, cercare, prenotare, perdere (ho perso)
 
 ## Words / expressions already taught
 ciao, buongiorno, grazie, prego, scusa, allora, piano, basta, andiamo, volentieri, purtroppo, va bene,
@@ -14,7 +14,8 @@ ho fame / ho sete / sono stanca / sono arrabbiata, numbers 1–1000, articles (i
 amico, ombrello, vacanza, sorpresa, felice, perché, cosa, dove, amore,
 café & restaurant phrases, shopping (leather) phrases, asking directions, jobs (che lavoro fai?), greetings & introductions,
 -TION → -ZIONE, -ITY → -ITÀ, educazione vs istruzione,
-false friends: camera, parenti, libreria, morbido, fattoria
+false friends: camera, parenti, libreria, morbido, fattoria,
+ho perso il treno, di nuovo
 
 ## Places already used
 Firenze: Piazza della Signoria, Palazzo Vecchio, Ponte Vecchio, Piazzale Michelangelo, Uffizi, Palazzo Pitti / Boboli, leather shops, lampredotto
@@ -27,4 +28,5 @@ Other: plane / flight to Rome
 | 2026-12-13 | 17:08 | Reel | Travel verbs (prendere, partire, pagare, cercare, prenotare) |
 | 2026-12-14 | 10:00 | Reel | Trevi Fountain – Marco & Anna (moneta, torniamo a Roma) |
 | 2026-12-14 | 14:00 | Carousel | 5 false friends |
-| 2026-12-14 | 21:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
+| 2026-12-13 | 23:30 | Trial Reel | Marco & Anna's Italy Trip Ep. 1 – Ho perso il treno (station) |
+| 2026-12-14 | 19:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
