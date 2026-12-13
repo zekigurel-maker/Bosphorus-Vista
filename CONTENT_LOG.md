@@ -25,6 +25,6 @@ Other: plane / flight to Rome
 | Date | Time (TR) | Format | Topic |
 |---|---|---|---|
 | 2026-12-13 | 17:08 | Reel | Travel verbs (prendere, partire, pagare, cercare, prenotare) |
-| 2026-12-14 | 10:00 | Reel | Trevi Fountain – Marco & Anna (moneta, torniamo a Roma) |
+| 2026-12-14 | 10:00 | Reel (Trial, posted 13 Dec ~21:00) | Trevi Fountain – Marco & Anna (moneta, torniamo a Roma) |
 | 2026-12-14 | 14:00 | Carousel | 5 false friends |
-| 2026-12-14 | 21:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
+| 2026-12-14 | 19:00 | Reel (Trial, posted 13 Dec ~21:00) | Anna – -TION/-ZIONE, -ITY/-ITÀ |
