@@ -1,0 +1,30 @@
+# Bosphorus Vista – content log
+Level: A1–A2. Check this list before planning new posts so topics and words are not repeated.
+
+## Verbs already taught (conjugation shown)
+essere, avere, parlare, abitare, chiamarsi, dormire, scrivere, uscire, sapere, conoscere,
+leggere, aprire, chiudere, ascoltare, comprare, andare, piacere, guardare, arrivare (passato prossimo),
+sembrare, bastare, prendere, partire, pagare, cercare, prenotare
+
+## Words / expressions already taught
+ciao, buongiorno, grazie, prego, scusa, allora, piano, basta, andiamo, volentieri, purtroppo, va bene,
+una volta / due volte, molto caldo / freddo / alto / basso, per ora, per sempre, qualche volta, ogni volta,
+davvero, magari, assurdo, perfetto, peccato, attento, subito, tranquillo, fantastico,
+ho fame / ho sete / sono stanca / sono arrabbiata, numbers 1–1000, articles (il, lo, la, l', un, uno, una),
+amico, ombrello, vacanza, sorpresa, felice, perché, cosa, dove, amore,
+café & restaurant phrases, shopping (leather) phrases, asking directions, jobs (che lavoro fai?), greetings & introductions,
+-TION → -ZIONE, -ITY → -ITÀ, educazione vs istruzione,
+false friends: camera, parenti, libreria, morbido, fattoria
+
+## Places already used
+Firenze: Piazza della Signoria, Palazzo Vecchio, Ponte Vecchio, Piazzale Michelangelo, Uffizi, Palazzo Pitti / Boboli, leather shops, lampredotto
+Roma: Piazza di Spagna, Colosseo, restaurant, café, Trevi Fountain, Trastevere-style street (Anna)
+Other: plane / flight to Rome
+
+## Posts
+| Date | Time (TR) | Format | Topic |
+|---|---|---|---|
+| 2026-12-13 | 17:08 | Reel | Travel verbs (prendere, partire, pagare, cercare, prenotare) |
+| 2026-12-14 | 10:00 | Reel | Trevi Fountain – Marco & Anna (moneta, torniamo a Roma) |
+| 2026-12-14 | 14:00 | Carousel | 5 false friends |
+| 2026-12-14 | 21:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
