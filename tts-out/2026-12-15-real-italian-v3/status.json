@@ -1,0 +1,20 @@
+{
+  "job": "tts-jobs/2026-12-15-real-italian-v3.json",
+  "ok": false,
+  "variants": [
+    {
+      "name": "isabella",
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+8%",
+      "pitch": "+18Hz"
+    },
+    {
+      "name": "emma",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+6%",
+      "pitch": "+10Hz"
+    }
+  ],
+  "error": "open() got an unexpected keyword argument 'metadata_errors'",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/Bosphorus-Vista/Bosphorus-Vista/tools/tts_runner.py\", line 61, in main\n    st[\"transcripts\"] = verify(clips)\n                        ~~~~~~^^^^^^^\n  File \"/home/runner/work/Bosphorus-Vista/Bosphorus-Vista/tools/tts_runner.py\", line 31, in verify\n    segs, _ = m.transcribe(path, language=lang or None, beam_size=5)\n              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/.local/lib/python3.14/site-packages/faster_whisper/transcribe.py\", line 834, in transcribe\n    audio = decode_audio(audio, sampling_rate=sampling_rate)\n  File \"/home/runner/.local/lib/python3.14/site-packages/faster_whisper/audio.py\", line 46, in decode_audio\n    with av.open(input_file, mode=\"r\", metadata_errors=\"ignore\") as container:\n         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"generated/av/container/core.py\", line 482, in av.container.core.open\nTypeError: open() got an unexpected keyword argument 'metadata_errors'\n"
+}
