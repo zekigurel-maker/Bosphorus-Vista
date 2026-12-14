@@ -1,0 +1,66 @@
+{
+  "job": "tts-jobs/2026-12-15-voice-samples.json",
+  "ok": true,
+  "line_errors": {
+    "g-zephyr/01b": "'content'",
+    "g-aoede/02b": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-2.5-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 14h46m11.230264012s"
+  },
+  "variants": [
+    {
+      "name": "g-leda",
+      "engine": "gemini",
+      "voice": "Leda",
+      "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"
+    },
+    {
+      "name": "g-zephyr",
+      "engine": "gemini",
+      "voice": "Zephyr",
+      "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"
+    },
+    {
+      "name": "g-aoede",
+      "engine": "gemini",
+      "voice": "Aoede",
+      "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"
+    },
+    {
+      "name": "emma",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+4%",
+      "pitch": "+0Hz"
+    },
+    {
+      "name": "isabella",
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz"
+    }
+  ],
+  "transcripts": {
+    "g-leda/h": "Textbook Italian is fine, but Italians also say this.",
+    "g-leda/01b": "Com'è da?",
+    "g-leda/02b": "Tutto opposto!",
+    "g-leda/05b": "Ci vediamo!",
+    "g-zephyr/h": "Textbook Italian is fine, but Italians also say this.",
+    "g-zephyr/02b": "tutta pasta",
+    "g-zephyr/05b": "Ci vediamo!",
+    "g-aoede/h": "Textbook Italian is fine, but Italians also say this.",
+    "g-aoede/01b": "Come va?",
+    "g-aoede/05b": "Ci vediamo!",
+    "emma/h": "Textbook Italian is fine, but Italians also say this.",
+    "emma/01b": "Come va?",
+    "emma/02b": "tutto a posto",
+    "emma/05b": "Ci vediamo!",
+    "isabella/h": "Textbook Italian is fine, but Italians also say this.",
+    "isabella/01b": "Come va?",
+    "isabella/02b": "tutto a posto",
+    "isabella/05b": "Ci vediamo."
+  },
+  "expected": {
+    "h": "Textbook Italian is fine... but Italians also say this!",
+    "01b": "Come va?",
+    "02b": "Tutto a posto!",
+    "05b": "Ci vediamo!"
+  }
+}
