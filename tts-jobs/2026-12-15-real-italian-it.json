@@ -1,0 +1,11 @@
+{"id": "2026-12-15-real-italian-it",
+ "voices": ["it-IT-IsabellaNeural", "it-IT-ElsaNeural"],
+ "rate": "-6%",
+ "lines": [
+  {"id": "00", "text": "Ciao!"},
+  {"id": "01a", "text": "Come stai?"}, {"id": "01b", "text": "Come va?"},
+  {"id": "02a", "text": "Molto bene, grazie."}, {"id": "02b", "text": "Tutto a posto!"},
+  {"id": "03a", "text": "Non lo so."}, {"id": "03b", "text": "Boh!"},
+  {"id": "04a", "text": "Sono molto stanca."}, {"id": "04b", "text": "Sono distrutta!"},
+  {"id": "05a", "text": "Arrivederci."}, {"id": "05b", "text": "Ci vediamo!"}
+ ]}
