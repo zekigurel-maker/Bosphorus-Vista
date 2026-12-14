@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-15-verbs-poster-b",
+ "steps": [
+  {
+   "type": "image",
+   "out": "veo-out/2026-12-15-verbs-poster-b.png",
+   "prompt": "Create a NEW educational Instagram poster in EXACTLY the same illustrated style, layout, colours and character as the first reference image (the \"5 Essential Italian Verbs\" poster): sunny Italian town background with flowers, cream rounded cards with gold borders, green numbered circles, navy verb titles, red English meanings, light-blue example sentence pills, Bosphorus Vista logo top-left, \"Parla Italiano\" logo with heart top-right, Italian flag ribbon bottom-left, \"@bosphorus.vista\" Instagram badge bottom-right. The girl is Anna from the second reference image (long curly blonde hair, olive green jacket, white top, pink backpack), Disney/Pixar-like illustration, a different pose in each card that acts out the verb. Vertical 4:5 poster. All text must be spelled EXACTLY as written below, perfectly legible.\n\nTitle: \"5 Everyday Italian Verbs\"  /  subtitle: \"Learn, conjugate & speak Italian!\"  /  blue pill: \"Verbs You Use Every Day\"\n\nCard 1 – \"Fare\" – \"To do / to make\" – Io faccio, Tu fai, Lui / Lei fa, Noi facciamo, Voi fate, Loro fanno – example pill: \"Faccio colazione.\" / \"I have breakfast.\" – Anna making coffee/breakfast.\nCard 2 – \"Volere\" – \"To want\" – Io voglio, Tu vuoi, Lui / Lei vuole, Noi vogliamo, Voi volete, Loro vogliono – example: \"Voglio un gelato!\" / \"I want an ice cream!\" – Anna holding a gelato happily.\nCard 3 – \"Potere\" – \"Can / to be able to\" – Io posso, Tu puoi, Lui / Lei può, Noi possiamo, Voi potete, Loro possono – example: \"Posso entrare?\" / \"Can I come in?\" – Anna peeking through a door.\nCard 4 – \"Dovere\" – \"Must / to have to\" – Io devo, Tu devi, Lui / Lei deve, Noi dobbiamo, Voi dovete, Loro devono – example: \"Devo studiare.\" / \"I have to study.\" – Anna with books, slightly tired.\nCard 5 (wide card at the bottom) – \"Venire\" – \"To come\" – Io vengo, Tu vieni, Lui / Lei viene, Noi veniamo, Voi venite, Loro vengono – example: \"Vieni con me!\" / \"Come with me!\" – Anna waving the viewer to follow her, with the tabby cat.\nFooter: \"✦ LEARN • EXPLORE • SPEAK ITALIAN ✦\".",
+   "refs": [
+    "characters/style-verbs-poster.png",
+    "characters/anna-ref.png"
+   ],
+   "aspectRatio": "4:5",
+   "model": "gemini-3.1-flash-image-preview"
+  }
+ ]
+}
