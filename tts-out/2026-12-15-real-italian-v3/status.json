@@ -1,0 +1,20 @@
+{
+  "job": "tts-jobs/2026-12-15-real-italian-v3.json",
+  "ok": false,
+  "variants": [
+    {
+      "name": "isabella",
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+8%",
+      "pitch": "+18Hz"
+    },
+    {
+      "name": "emma",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+6%",
+      "pitch": "+10Hz"
+    }
+  ],
+  "error": "[Errno 2] No such file or directory: 'ffmpeg'",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/Bosphorus-Vista/Bosphorus-Vista/tools/tts_runner.py\", line 65, in main\n    st[\"transcripts\"] = verify(clips)\n                        ~~~~~~^^^^^^^\n  File \"/home/runner/work/Bosphorus-Vista/Bosphorus-Vista/tools/tts_runner.py\", line 32, in verify\n    pcm = subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-i\", path, \"-f\", \"s16le\", \"-ac\", \"1\", \"-ar\", \"16000\", \"-\"],\n          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         capture_output=True, check=True).stdout\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 1990, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+}
