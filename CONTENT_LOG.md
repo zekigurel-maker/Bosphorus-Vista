@@ -15,11 +15,12 @@ amico, ombrello, vacanza, sorpresa, felice, perché, cosa, dove, amore,
 café & restaurant phrases, shopping (leather) phrases, asking directions, jobs (che lavoro fai?), greetings & introductions,
 -TION → -ZIONE, -ITY → -ITÀ, educazione vs istruzione,
 false friends: camera, parenti, libreria, morbido, fattoria,
-ho perso il treno, di nuovo
+ho perso il treno, di nuovo,
+metti la mano, ho paura, la verità, vero?, quasi sempre
 
 ## Places already used
 Firenze: Piazza della Signoria, Palazzo Vecchio, Ponte Vecchio, Piazzale Michelangelo, Uffizi, Palazzo Pitti / Boboli, leather shops, lampredotto
-Roma: Piazza di Spagna, Colosseo, restaurant, café, Trevi Fountain, Trastevere-style street (Anna)
+Roma: Piazza di Spagna, Colosseo, restaurant, café, Trevi Fountain, Trastevere-style street (Anna), Bocca della Verità (Santa Maria in Cosmedin)
 Other: plane / flight to Rome
 
 ## Posts
@@ -29,4 +30,6 @@ Other: plane / flight to Rome
 | 2026-12-14 | 10:00 | Reel | Trevi Fountain – Marco & Anna (moneta, torniamo a Roma) |
 | 2026-12-14 | 14:00 | Carousel | 5 false friends |
 | 2026-12-13 | 23:30 | Trial Reel | Marco & Anna's Italy Trip Ep. 1 – Ho perso il treno (station) |
+| 2026-12-14 | 16:00 | Reel | Bocca della Verità – Marco & Anna (ho paura, quasi sempre) |
 | 2026-12-14 | 19:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
+| 2026-12-15 | 10:00 | Reel | Ep. 1 Ho perso il treno – normal Reel (was trial) |
