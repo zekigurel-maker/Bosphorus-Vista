@@ -1,0 +1,61 @@
+{
+  "job": "tts-jobs/2026-12-15-real-italian-v3.json",
+  "ok": true,
+  "variants": [
+    {
+      "name": "isabella",
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+8%",
+      "pitch": "+18Hz"
+    },
+    {
+      "name": "emma",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+6%",
+      "pitch": "+10Hz"
+    }
+  ],
+  "transcripts": {
+    "isabella/h1": "Textbook Italian is fine.",
+    "isabella/h2": "But Italians also say this",
+    "isabella/01a": "Come stai?",
+    "isabella/01b": "Come fa?",
+    "isabella/02a": "Molto bene, grazie.",
+    "isabella/02b": "tutto a posto",
+    "isabella/03a": "Non lo so.",
+    "isabella/03b": "Bo",
+    "isabella/04a": "Sono molto stanca",
+    "isabella/04b": "Sono distrutta",
+    "isabella/05a": "Arrivederci!",
+    "isabella/05b": "Ci vediamo.",
+    "isabella/e1": "Save this. Which one do you use?",
+    "emma/h1": "Textbook Italian is fine.",
+    "emma/h2": "But Italians also say this.",
+    "emma/01a": "Come stai?",
+    "emma/01b": "Come va?",
+    "emma/02a": "Molto bene! Grazie!",
+    "emma/02b": "tutto a posto",
+    "emma/03a": "non lo so",
+    "emma/03b": "Oh",
+    "emma/04a": "Sono molto stanca",
+    "emma/04b": "Sono distrutta",
+    "emma/05a": "Arrivederci",
+    "emma/05b": "Ci vediamo!",
+    "emma/e1": "Save this. Which one do you use?"
+  },
+  "expected": {
+    "h1": "Textbook Italian is fine...",
+    "h2": "But Italians also say this!",
+    "01a": "Come stai?",
+    "01b": "Come va?",
+    "02a": "Molto bene, grazie.",
+    "02b": "Tutto a posto!",
+    "03a": "Non lo so.",
+    "03b": "Boh!",
+    "04a": "Sono molto stanca.",
+    "04b": "Sono distrutta!",
+    "05a": "Arrivederci.",
+    "05b": "Ci vediamo!",
+    "e1": "Save this! Which one do you use?"
+  }
+}
