@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Make voice lines from tts-jobs/*.json with free Microsoft Edge voices (edge-tts).
 
-Job: {"id": "x", "voices": ["it-IT-IsabellaMultilingualNeural", ...], "rate": "+0%",
-      "lines": [{"id": "01", "text": "..."}, ...]}
-Writes tts-out/<id>/<line>.mp3, <line>.json (word timings) and tts-out/<id>/status.json.
+Simple job: {"id","voices":[...],"rate","pitch","lines":[{"id","text","lang"}]}
+  -> tts-out/<id>/<line>.mp3 + <line>.json (word timings)
+Variant job: add "variants":[{"name","voice","rate","pitch"}]
+  -> tts-out/<id>/<variant>/<line>.mp3
+"verify": true transcribes every clip with faster-whisper (language = line "lang")
+so pronunciation can be checked without listening. Results go to status.json.
 A job is skipped when its status.json exists (delete it to rerun).
 """
 import asyncio, glob, json, os, traceback
 import edge_tts
 
-async def one(text, voice, rate, mp3, js):
-    c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+async def one(text, voice, rate, pitch, mp3, js):
+    c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     words = []
     with open(mp3, "wb") as f:
         async for ch in c.stream():
@@ -20,6 +23,15 @@ async def one(text, voice, rate, mp3, js):
                 words.append({"t": ch["offset"] / 1e7, "d": ch["duration"] / 1e7, "w": ch["text"]})
     json.dump(words, open(js, "w"), ensure_ascii=False)
 
+def verify(clips):
+    from faster_whisper import WhisperModel
+    m = WhisperModel("small", device="cpu", compute_type="int8")
+    out = {}
+    for key, path, lang in clips:
+        segs, _ = m.transcribe(path, language=lang or None, beam_size=5)
+        out[key] = " ".join(s.text.strip() for s in segs)
+    return out
+
 async def main():
     for path in sorted(glob.glob("tts-jobs/*.json")):
         job = json.load(open(path))
@@ -28,16 +40,26 @@ async def main():
             continue
         os.makedirs(out, exist_ok=True)
         st = {"job": path, "ok": False}
-        voices = job.get("voices") or ["it-IT-IsabellaMultilingualNeural"]
         try:
             avail = {v["ShortName"] for v in await edge_tts.list_voices()}
-            st["italian_voices"] = sorted(v for v in avail if v.startswith("it-") or "Multilingual" in v)
-            voice = next((v for v in voices if v in avail), None)
-            if not voice:
-                raise RuntimeError("none of the requested voices is available")
-            st["voice"] = voice
-            for ln in job["lines"]:
-                await one(ln["text"], voice, job.get("rate", "+0%"), f"{out}/{ln['id']}.mp3", f"{out}/{ln['id']}.json")
+            variants = job.get("variants")
+            if not variants:
+                v = next((v for v in job.get("voices", ["it-IT-IsabellaNeural"]) if v in avail), None)
+                variants = [{"name": "", "voice": v, "rate": job.get("rate", "+0%"), "pitch": job.get("pitch", "+0Hz")}]
+            clips = []
+            for var in variants:
+                if var["voice"] not in avail:
+                    raise RuntimeError(f"voice not available: {var['voice']}")
+                d = os.path.join(out, var["name"]) if var["name"] else out
+                os.makedirs(d, exist_ok=True)
+                for ln in job["lines"]:
+                    mp3 = f"{d}/{ln['id']}.mp3"
+                    await one(ln["text"], ln.get("voice", var["voice"]), var.get("rate", "+0%"), var.get("pitch", "+0Hz"), mp3, f"{d}/{ln['id']}.json")
+                    clips.append((f"{var['name']}/{ln['id']}", mp3, ln.get("lang")))
+            st["variants"] = variants
+            if job.get("verify"):
+                st["transcripts"] = verify(clips)
+                st["expected"] = {ln["id"]: ln["text"] for ln in job["lines"]}
             st["ok"] = True
         except Exception as e:
             st["error"] = str(e); st["trace"] = traceback.format_exc()[-2000:]

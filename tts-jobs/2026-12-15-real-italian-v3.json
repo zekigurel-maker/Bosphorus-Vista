@@ -1,0 +1,15 @@
+{"id": "2026-12-15-real-italian-v3", "verify": true,
+ "variants": [
+  {"name": "isabella", "voice": "it-IT-IsabellaNeural", "rate": "+8%", "pitch": "+18Hz"},
+  {"name": "emma", "voice": "en-US-EmmaMultilingualNeural", "rate": "+6%", "pitch": "+10Hz"}
+ ],
+ "lines": [
+  {"id": "h1", "lang": "en", "text": "Textbook Italian is fine..."},
+  {"id": "h2", "lang": "en", "text": "But Italians also say this!"},
+  {"id": "01a", "lang": "it", "text": "Come stai?"}, {"id": "01b", "lang": "it", "text": "Come va?"},
+  {"id": "02a", "lang": "it", "text": "Molto bene, grazie."}, {"id": "02b", "lang": "it", "text": "Tutto a posto!"},
+  {"id": "03a", "lang": "it", "text": "Non lo so."}, {"id": "03b", "lang": "it", "text": "Boh!"},
+  {"id": "04a", "lang": "it", "text": "Sono molto stanca."}, {"id": "04b", "lang": "it", "text": "Sono distrutta!"},
+  {"id": "05a", "lang": "it", "text": "Arrivederci."}, {"id": "05b", "lang": "it", "text": "Ci vediamo!"},
+  {"id": "e1", "lang": "en", "text": "Save this! Which one do you use?"}
+ ]}
