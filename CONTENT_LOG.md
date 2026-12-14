@@ -5,7 +5,7 @@ Level: A1–A2. Check this list before planning new posts so topics and words ar
 essere, avere, parlare, abitare, chiamarsi, dormire, scrivere, uscire, sapere, conoscere,
 leggere, aprire, chiudere, ascoltare, comprare, andare, piacere, guardare, arrivare (passato prossimo),
 sembrare, bastare, prendere, partire, pagare, cercare, prenotare, perdere (ho perso),
-fare, volere, potere, dovere, venire (full present conjugation, carousel Part 3)
+(fare, volere, potere, dovere, venire: carousel Part 3 drafted but NOT posted – still free to use)
 
 ## Words / expressions already taught
 ciao, buongiorno, grazie, prego, scusa, allora, piano, basta, andiamo, volentieri, purtroppo, va bene,
@@ -34,4 +34,4 @@ Other: plane / flight to Rome
 | 2026-12-14 | 16:00 | Reel | Bocca della Verità – Marco & Anna (ho paura, quasi sempre) |
 | 2026-12-14 | 19:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
 | 2026-12-15 | 10:00 | Reel | Ep. 1 Ho perso il treno – normal Reel (was trial) |
-| 2026-12-15 | 12:00 (draft, not scheduled) | Carousel | 5 verbs you use daily – Part 3 (fare, volere, potere, dovere, venire) |
+| 2026-12-15 | – (cancelled by user, not posted) | Carousel | 5 verbs you use daily – Part 3 (fare, volere, potere, dovere, venire) |
