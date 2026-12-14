@@ -1,0 +1,16 @@
+{
+  "job": "tts-jobs/2026-12-15-real-italian-it.json",
+  "ok": true,
+  "italian_voices": [
+    "en-AU-WilliamMultilingualNeural",
+    "en-US-AndrewMultilingualNeural",
+    "en-US-AvaMultilingualNeural",
+    "en-US-BrianMultilingualNeural",
+    "en-US-EmmaMultilingualNeural",
+    "it-IT-DiegoNeural",
+    "it-IT-IsabellaNeural",
+    "ko-KR-HyunsuMultilingualNeural",
+    "pt-BR-ThalitaMultilingualNeural"
+  ],
+  "voice": "it-IT-IsabellaNeural"
+}
