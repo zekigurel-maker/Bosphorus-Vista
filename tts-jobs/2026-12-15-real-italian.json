@@ -1,0 +1,12 @@
+{"id": "2026-12-15-real-italian",
+ "voices": ["it-IT-IsabellaMultilingualNeural", "it-IT-GiuseppeMultilingualNeural", "en-US-AvaMultilingualNeural", "it-IT-ElsaNeural"],
+ "rate": "-4%",
+ "lines": [
+  {"id": "00", "text": "Textbook Italian is great! But Italians also say it like this."},
+  {"id": "01a", "text": "Come stai?"}, {"id": "01b", "text": "You can also say: Come va?"},
+  {"id": "02a", "text": "Molto bene, grazie."}, {"id": "02b", "text": "Or simply: Tutto a posto!"},
+  {"id": "03a", "text": "Non lo so."}, {"id": "03b", "text": "Italians often just say: Boh!"},
+  {"id": "04a", "text": "Sono molto stanca."}, {"id": "04b", "text": "Or: Sono distrutta!"},
+  {"id": "05a", "text": "Arrivederci."}, {"id": "05b", "text": "With friends: Ci vediamo!"},
+  {"id": "99", "text": "Save this, and tell me which one you use. Ci vediamo!"}
+ ]}
