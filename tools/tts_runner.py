@@ -28,7 +28,11 @@ def verify(clips):
     m = WhisperModel("small", device="cpu", compute_type="int8")
     out = {}
     for key, path, lang in clips:
-        segs, _ = m.transcribe(path, language=lang or None, beam_size=5)
+        import subprocess, numpy as np
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True, check=True).stdout
+        audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+        segs, _ = m.transcribe(audio, language=lang or None, beam_size=5)
         out[key] = " ".join(s.text.strip() for s in segs)
     return out
 
