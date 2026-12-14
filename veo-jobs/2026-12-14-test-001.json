@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-14-test-001",
+  "note": "Connection test: one first frame + one 8s clip. Not for publishing.",
+  "steps": [
+    {
+      "type": "image",
+      "out": "veo-out/2026-12-14-test-001-frame.png",
+      "aspectRatio": "9:16",
+      "refs": ["characters/marco-anna-ref.png"],
+      "prompt": "Use the two characters from the reference image exactly as they are (same faces, hair, outfits, 3D animated film style): Anna, curly blonde hair, olive green jacket, white top, beige trousers, pink backpack; Marco, dark wavy hair, dark green overshirt, white t-shirt, dark jeans. New scene: they stand side by side at the counter of a colourful Italian gelateria in Rome, glass display of gelato in front of them, warm afternoon light. Vertical 9:16 frame, medium shot from the waist up, both faces clearly visible, looking at the gelato. No text, no letters, no logos, no watermark."
+    },
+    {
+      "type": "video",
+      "out": "veo-out/2026-12-14-test-001.mp4",
+      "firstFrame": "veo-out/2026-12-14-test-001-frame.png",
+      "aspectRatio": "9:16",
+      "durationSeconds": 8,
+      "prompt": "3D animated film style, keep both characters exactly as in the first frame. Marco turns to the gelato seller with a big smile and says in Italian, clearly and slowly: \"Due gelati, per favore!\" Then Anna points at the chocolate gelato, laughs and says in Italian: \"Al cioccolato!\" Natural, relaxed movements, gentle camera push-in. Ambient sound of a busy Roman street. No music, no subtitles, no on-screen text, no logos.",
+      "negativePrompt": "text, subtitles, captions, letters, logo, watermark, distorted faces, extra fingers"
+    }
+  ]
+}
