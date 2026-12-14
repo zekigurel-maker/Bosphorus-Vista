@@ -16,6 +16,7 @@ amico, ombrello, vacanza, sorpresa, felice, perché, cosa, dove, amore,
 café & restaurant phrases, shopping (leather) phrases, asking directions, jobs (che lavoro fai?), greetings & introductions,
 -TION → -ZIONE, -ITY → -ITÀ, educazione vs istruzione,
 false friends: camera, parenti, libreria, morbido, fattoria,
+come va?, tutto a posto, boh, sono distrutta/o, ci vediamo (textbook vs real Italian),
 ho perso il treno, di nuovo,
 metti la mano, ho paura, la verità, vero?, quasi sempre
 
@@ -35,3 +36,4 @@ Other: plane / flight to Rome
 | 2026-12-14 | 19:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
 | 2026-12-15 | 10:00 | Reel | Ep. 1 Ho perso il treno – normal Reel (was trial) |
 | 2026-12-15 | – (cancelled by user, not posted) | Carousel | 5 verbs you use daily – Part 3 (fare, volere, potere, dovere, venire) |
+| 2026-12-14 | 21:00 | Reel | Textbook vs real Italian – Anna voice, Spanish Steps (v4) |
