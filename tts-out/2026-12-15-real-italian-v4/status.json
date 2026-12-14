@@ -1,0 +1,42 @@
+{
+  "job": "tts-jobs/2026-12-15-real-italian-v4.json",
+  "ok": true,
+  "variants": [
+    {
+      "name": "isabella",
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz"
+    }
+  ],
+  "transcripts": {
+    "isabella/h1": "Textbook Italian is fine.",
+    "isabella/h2": "But Italians also say this",
+    "isabella/01a": "Come stai?",
+    "isabella/01b": "Come va?",
+    "isabella/02a": "Molto bene, grazie.",
+    "isabella/02b": "tutto a posto",
+    "isabella/03a": "Non lo so.",
+    "isabella/03b": "Bo",
+    "isabella/04a": "Sono molto stanca",
+    "isabella/04b": "Sono distrutta",
+    "isabella/05a": "Arrivederci!",
+    "isabella/05b": "Ci vediamo.",
+    "isabella/e1": "Save this. Which one do you use?"
+  },
+  "expected": {
+    "h1": "Textbook Italian is fine...",
+    "h2": "But Italians also say this!",
+    "01a": "Come stai?",
+    "01b": "Come va?",
+    "02a": "Molto bene, grazie.",
+    "02b": "Tutto a posto!",
+    "03a": "Non lo so.",
+    "03b": "Boh!",
+    "04a": "Sono molto stanca.",
+    "04b": "Sono distrutta!",
+    "05a": "Arrivederci.",
+    "05b": "Ci vediamo!",
+    "e1": "Save this! Which one do you use?"
+  }
+}
