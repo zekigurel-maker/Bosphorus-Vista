@@ -9,8 +9,26 @@ Variant job: add "variants":[{"name","voice","rate","pitch"}]
 so pronunciation can be checked without listening. Results go to status.json.
 A job is skipped when its status.json exists (delete it to rerun).
 """
-import asyncio, glob, json, os, traceback
+import asyncio, base64, glob, json, os, subprocess, traceback, urllib.request, urllib.error
 import edge_tts
+
+GKEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GAPI = "https://generativelanguage.googleapis.com/v1beta"
+
+def gemini_tts(text, voice, style, model, mp3):
+    """Gemini TTS: natural-language style direction + prebuilt voice. Key never printed."""
+    body = {"contents": [{"parts": [{"text": f"{style}: {text}" if style else text}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    r = urllib.request.Request(f"{GAPI}/models/{model}:generateContent", data=json.dumps(body).encode(),
+                               headers={"x-goog-api-key": GKEY, "Content-Type": "application/json"})
+    try:
+        res = json.loads(urllib.request.urlopen(r, timeout=180).read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:600]}") from None
+    pcm = base64.b64decode(res["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", "-b:a", "160k", mp3],
+                   input=pcm, check=True)
 
 async def one(text, voice, rate, pitch, mp3, js):
     c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
@@ -52,13 +70,21 @@ async def main():
                 variants = [{"name": "", "voice": v, "rate": job.get("rate", "+0%"), "pitch": job.get("pitch", "+0Hz")}]
             clips = []
             for var in variants:
-                if var["voice"] not in avail:
+                eng = var.get("engine", "edge")
+                if eng == "edge" and var["voice"] not in avail:
                     raise RuntimeError(f"voice not available: {var['voice']}")
                 d = os.path.join(out, var["name"]) if var["name"] else out
                 os.makedirs(d, exist_ok=True)
                 for ln in job["lines"]:
                     mp3 = f"{d}/{ln['id']}.mp3"
-                    await one(ln["text"], ln.get("voice", var["voice"]), var.get("rate", "+0%"), var.get("pitch", "+0Hz"), mp3, f"{d}/{ln['id']}.json")
+                    try:
+                        if eng == "gemini":
+                            gemini_tts(ln["text"], var["voice"], var.get("style", ""), var.get("model", "gemini-2.5-flash-preview-tts"), mp3)
+                        else:
+                            await one(ln["text"], ln.get("voice", var["voice"]), var.get("rate", "+0%"), var.get("pitch", "+0Hz"), mp3, f"{d}/{ln['id']}.json")
+                    except Exception as e:
+                        st.setdefault("line_errors", {})[f"{var['name']}/{ln['id']}"] = str(e)[:700]
+                        continue
                     clips.append((f"{var['name']}/{ln['id']}", mp3, ln.get("lang")))
             st["variants"] = variants
             if job.get("verify"):

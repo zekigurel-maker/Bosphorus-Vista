@@ -1,0 +1,14 @@
+{"id": "2026-12-15-voice-samples", "verify": true,
+ "variants": [
+  {"name": "g-leda", "engine": "gemini", "voice": "Leda", "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"},
+  {"name": "g-zephyr", "engine": "gemini", "voice": "Zephyr", "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"},
+  {"name": "g-aoede", "engine": "gemini", "voice": "Aoede", "style": "Read this aloud as Anna, a bright, cheerful, young Italian woman in her early twenties, warm and playful, natural Italian pronunciation for Italian words"},
+  {"name": "emma", "voice": "en-US-EmmaMultilingualNeural", "rate": "+4%", "pitch": "+0Hz"},
+  {"name": "isabella", "voice": "it-IT-IsabellaNeural", "rate": "+6%", "pitch": "+0Hz"}
+ ],
+ "lines": [
+  {"id": "h", "lang": "en", "text": "Textbook Italian is fine... but Italians also say this!"},
+  {"id": "01b", "lang": "it", "text": "Come va?"},
+  {"id": "02b", "lang": "it", "text": "Tutto a posto!"},
+  {"id": "05b", "lang": "it", "text": "Ci vediamo!"}
+ ]}

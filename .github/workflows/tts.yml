@@ -21,7 +21,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install edge-tts==7.4.2 faster-whisper==1.1.1
-      - run: python3 tools/tts_runner.py
+      - name: Make voice lines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/tts_runner.py
       - name: Commit results
         run: |
           git config user.name "tts-bot"
