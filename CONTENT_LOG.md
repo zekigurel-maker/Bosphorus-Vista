@@ -34,7 +34,9 @@ Other: plane / flight to Rome
 | 2026-12-13 | 23:30 | Trial Reel | Marco & Anna's Italy Trip Ep. 1 – Ho perso il treno (station) |
 | 2026-12-14 | 16:00 | Reel | Bocca della Verità – Marco & Anna (ho paura, quasi sempre) |
 | 2026-12-14 | 19:00 | Reel | Anna – -TION/-ZIONE, -ITY/-ITÀ |
-| 2026-12-15 | 10:00 | Reel | Ep. 1 Ho perso il treno – normal Reel (was trial) |
+| 2026-12-15 | morning (by user) | Reel | Ep. 1 Ho perso il treno – trial shared to feed by user; scheduled 10:00 post cancelled |
 | 2026-12-15 | – (cancelled by user, not posted) | Carousel | 5 verbs you use daily – Part 3 (fare, volere, potere, dovere, venire) |
 | 2026-12-14 | 21:00 | Reel | Textbook vs real Italian – Anna voice, Spanish Steps (v4) |
 | 2026-12-15 | 12:00 | Image post | 5 everyday verbs poster (fare, mangiare, dire, vedere, capire) – user adds music in app |
+| 2026-12-15 | 09:3x | Trial Reel | Marco & Anna Ep. 2 – Al bar (un latte = milk, Quanto costa?) |
+| 2026-12-15 | 14:00 (by user) | Reel | Ep. 2 – Al bar, normal Reel |
